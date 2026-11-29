@@ -21,7 +21,7 @@ A lightweight Bash fetch script for X11 that prints display server and session d
 1. **Clone the repository** (or download `x11fetch.sh` directly):
 
    ```bash
-   git clone [https://github.com/](https://github.com/)<your-username>/x11fetch.git
+   git clone https://github/Lazarus0734/x11fetch-rework.git
    cd x11fetch
    ```
 
